@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Rasa Nusantara</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+        body { background: #f4f7fb; color: #333; }
+        header {
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            color: white; padding: 25px; text-align: center;
+        }
+        nav { background: #005bb5; padding: 12px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        .container { width: 90%; margin: 30px auto; }
+        h2 { margin-bottom: 15px; color: #005bb5; }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1561047029-3000c68339ca') center/cover;
+            color: white; padding: 60px; border-radius: 10px; text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .hero h1 { font-size: 36px; margin-bottom: 10px; }
+        .hero p { font-size: 18px; }
+        .grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;
+        }
+        .card {
+            background: white; padding: 20px; border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .card img { width: 100%; border-radius: 10px; height: 180px; object-fit: cover; }
+        .card h3 { margin: 10px 0; }
+        .price { color: #0072ff; font-weight: bold; }
+        form {
+            background: white; padding: 25px; border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        label { display: block; margin-top: 15px; font-weight: bold; }
+        input, select, textarea {
+            width: 100%; padding: 10px; margin-top: 5px;
+            border-radius: 5px; border: 1px solid #ccc;
+        }
+        button {
+            margin-top: 20px; padding: 12px; width: 100%;
+            background: #0072ff; color: white; border: none;
+            border-radius: 5px; font-size: 16px; cursor: pointer;
+        }
+        button:hover { background: #005bb5; }
+        footer {
+            background: #333; color: white; text-align: center;
+            padding: 15px; margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kedai Rasa Nusantara</h1>
+    <p>Nusantara, Satukan rasa 🍧</p>
+</header>
+
+<nav>
+    <a href="#home">Beranda</a>
+    <a href="#menu">Menu</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#pesan">Pemesanan</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<div class="container" id="home">
+    <div class="hero">
+        <h1>Selamat Datang di Kedai Rasa Nusantara Kami</h1>
+        <p>Menyediakan berbagai makanan dan minuman es segar untuk semua suasana</p>
+    </div>
+</div>
+
+<div class="container" id="menu">
+    <h2>Menu Favorit</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/c:\Users\lenovo\Pictures\mie bangladesh.jpg">
+            <h3>Mie Bangladesh</h3>
+            <p>Mie yang kenyal dengan perpaduan rempah dan rasa gurih</p>
+            <p class="price">Rp15.000</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b">
+            <h3>Donat Kampung</h3>
+            <p>Jeruk peras asli, segar dan sehat</p>
+            <p class="price">Rp2.000</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1598515213381-80d0e11d33d8">
+            <h3>Es Campur</h3>
+            <p>Campuran buah, cincau, dan sirup</p>
+            <p class="price">Rp10.000</p>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="layanan">
+    <h2>Layanan Kami</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Dine In</h3>
+            <p>Minum es atau makan langsung di tempat yang nyaman</p>
+        </div>
+        <div class="card">
+            <h3>Take Away</h3>
+            <p>Bawa pulang makanan atau minuman favorit Anda</p>
+        </div>
+        <div class="card">
+            <h3>Pesan Online</h3>
+            <p>Pesan lewat website dan ambil di toko</p>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="pesan">
+    <h2>Pemesanan</h2>
+    <form onsubmit="return alert('Pesanan Anda berhasil dikirim!')">
+        <label>Nama Pelanggan</label>
+        <input type="text" required>
+
+        <label>No. HP</label>
+        <input type="tel" required>
+
+        <label>Pilih Menu</label>
+        <select required>
+            <option value="">-- Pilih Menu --</option>
+            <option>Mie Bangladesh</option>
+            <option>Donat Kampung</option>
+            <option>Es Campur</option>
+        </select>
+
+        <label>Jumlah</label>
+        <input type="number" min="1" value="1">
+
+        <label>Jenis Layanan</label>
+        <select>
+            <option>Dine In</option>
+            <option>Take Away</option>
+            <option>Pesan Online</option>
+        </select>
+
+        <label>Catatan Tambahan</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Kirim Pesanan</button>
+    </form>
+</div>
+
+<div class="container" id="kontak">
+    <h2>Kontak Kami</h2>
+    <p>📍 Jl. Maulana Yusuf No. 30, Indonesia</p>
+    <p>📞 0823-1126-7063</p>
+    <p>📧 kedairasanusantara@email.com</p>
+</div>
+
+<footer>
+    <p>&copy; 2025 Kedai Rasa Nusantara</p>
+</footer>
+
+</body>
+</html>
